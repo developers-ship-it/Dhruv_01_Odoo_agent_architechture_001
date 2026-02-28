@@ -1,0 +1,10 @@
+Inventory Summary for 2025
+
+Total SKUs/products tracked: 4,369
+Total warehouse/storage locations: 12
+Total on-hand quantity: 300,253.35 units
+Total inventory value: $13,918,310.53
+Total reserved stock: 0 units
+Low stock products (below minimum): 1
+Pending receipts (incoming): 9
+Pending deliveries (outgoing): 12
